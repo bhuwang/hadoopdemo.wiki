@@ -1,1 +1,1 @@
-Put your queries here.
+Take an existing sample of 3 node cluster and build a new image and push it to docker hub and use it again.
