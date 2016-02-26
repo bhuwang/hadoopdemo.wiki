@@ -1,4 +1,8 @@
-Hadoop Services:
+- Cluster Setup
+
+- Docker Setup 
+
+- Hadoop Services:
 
 Master Services:
 
